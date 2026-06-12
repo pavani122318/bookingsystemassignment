@@ -1,0 +1,36 @@
+Customer : Kiran
+Movie : OG
+Theater : PVR
+Show : 6:00 PM
+Tickets : 5
+Amount : 1000
+Remaining Balance : 500
+Date : 09-06-2026
+-----------------------------------
+Customer : Neelapu
+Movie : OG
+Theater : PVR
+Show : 2:00 PM
+Tickets : 3
+Amount : 600
+Remaining Balance : 4400
+Date : 10-06-2026
+-----------------------------------
+Customer : Neelapu
+Movie : OG
+Theater : PVR
+Show : 2:00 PM
+Tickets : 2
+Amount : 400
+Remaining Balance : 4600
+Date : 10-06-2026
+-----------------------------------
+Customer : Kiran
+Movie : OG
+Theater : PVR
+Show : 10:00 AM
+Tickets : 2
+Amount : 400
+Remaining Balance : 1100
+Date : 12-06-2026
+-----------------------------------
